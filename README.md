@@ -1,77 +1,136 @@
-# 💫 About Me:
-### Hi, I'm Rita Magdy 👋
-**Full-StackDeveloper| Flutter & E-Commerce Specialist | Coding Educator**
+<h1 align="center">Hi, I'm Rita Magdy 👋</h1>
 
-I build practical, reliable software across web, mobile, and e-commerce—ranging from relational backend APIs and transactional workflows to interactive mobile apps with proven Experience at weagles marketing.
+<p align="center">
+  <b>Junior Full-Stack Developer</b> · React · Node.js · Express · MySQL · Flutter<br/>
+  B.Sc. Computer Science, Alexandria University (2024) · Alexandria, Egypt · Open to work
+</p>
 
-- 🛠️ **Backend & Databases:** Designing REST APIs with **Node.js**, **Express**, and **MySQL**, focusing on clean relational schemas, normalization, indexing, atomic transactions, authentication, and role-based access control (RBAC).
-- 📱 **Mobile & Full-Stack Apps:** Crafting responsive web interfaces and cross-platform **Flutter** applications with clean state/architecture patterns and user-focused workflows.
-- 🛍️ **E-Commerce & Front-End:** Customizing **Shopify** (Liquid) and **WordPress** storefronts and front-end experiences with strong attention to performance, usability, and maintainable UI.
-- 🎓 **Coding Education:** Teaching programming and logical problem-solving to kids and teens, turning abstract computer science concepts into hands-on projects With proven Experience at ISchool for 2 years 
-
----
-
-### What I’m Focused On & Building
-- **Mini ERP REST API (Node.js, Express, MySQL):** End-to-end backend modeling customers, orders, payments, inventory, and role-based access—emphasizing data integrity, relational structure, and clear API boundaries.
-- **Database & Backend Architecture:** Strengthening query performance through thoughtful indexing and schema normalization, alongside safe multi-step state updates via database transactions and auth flows.
-- **Ed-Tech & Interactive Learning Tools:** Creating beginner-friendly tools and projects that help students learn coding fundamentals through active building.
+<p align="center">
+  <a href="https://www.linkedin.com/in/rita-magdy-033054268/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:ritamagdy99@gmail.com"><img src="https://img.shields.io/badge/Email-ritamagdy99@gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
 
-### Tech Stack
-- **Languages:** JavaScript, Dart, Python, HTML5, CSS3, SQL
-- **Backend & Databases:** Node.js, Express.js, MySQL, REST APIs, JWT / Auth & RBAC
-- **Frontend & Mobile:** React, Tailwind CSS, Flutter, Shopify Liquid, WordPress
-- **Tools & Workflow:** Git, GitHub, Postman / API Testing, MySQL Workbench, VS Code
-- **Hosting & Domains:** Hostgator,  GoDaddy, Google workspace for migration , vercel , netlify 
+## 👩‍💻 About me
 
----
+I'm a full-stack developer with **2+ years of experience** building web and mobile apps for real clients. I've taken **6 client products from requirements to production** (Shopify, e-commerce, landing pages, scheduling sites), and I've taught programming to **about 700 K-12 students**, which is why I write code and documentation that other people can follow.
 
-## E-Commerce & Web Engineering Projects
+I'm strongest in **React, Node.js, Express and MySQL**, with REST API design and JWT authentication, plus **1+ year of Flutter**. I'm currently learning **CI/CD** to automate testing and releases.
 
-### 1. Cleo — Shopify E-Commerce Storefront
-- **Live Store:** [cleo-us.store](https://cleo-us.store/)
-- **Platform:** Shopify
-- **Overview:** Engineered and configured a Shopify e-commerce storefront tailored for online shopping and brand presentation integrated with payment
-- **Key Contributions:**
-  - Set up and customized the storefront layout, navigation, and product merchandising for a smooth shopping experience and AI chatbot assistant.
-  - Configured store settings, responsive design behavior, and storefront components for production launch and working on clients updates adding or removing and       sections working on campaigns  and discounts adding emails flow for new customers and birthdays gifts discounts and adding any marketing app integration       depends on marketing requirements 
+## 📈 Results from client work
 
----
+- 🔍 Raised a finance company's website from **30 to 91 in SEO score** and **40 to 85 in performance** (out of 100) through on-page SEO and speed optimization
+- 🛒 Shipped a Shopify store with an **AI shopping assistant**, plus checkout, promotions and reviews improvements
+- 📅 Integrated **Calendly, Google Calendar, payment and checkout flows** into client sites
+- 🌐 Handled the full delivery: domains, DNS, SSL, hosting and go-live
 
-### 2. Weagles Marketing — Marketing Agency Website & SEO
-- **Live Website:** [weaglesmarketing.com](https://www.weaglesmarketing.com/)
-- **Platform:** WordPress
-- **Overview:** Built the marketing agency website from scratch and led technical/on-page SEO improvements to strengthen search visibility.
-- **Key Contributions:**
-  - Developed the site structure and pages from the ground up with responsive layouts aligned to the agency's brand.
-  - Implemented SEO improvements across site structure, metadata, and content optimization for the marketing company.
+## 🚀 Featured projects
 
----
+### 🛍️ [Store: Full-Stack E-Commerce Application](https://github.com/ritamagdy22/E-commerce-Website-Nodejs-MySQl)
+`React` `Node.js` `Express` `MySQL` `JWT` `bcrypt` `Multer`
 
-### 3. Interwoven — E-Commerce Storefront (Promotions, Reviews & Payments)
-- **Live Store:** [interwovenap.com](https://interwovenap.com/)
-- **Platform:** E-Commerce Storefront
-- **Overview:** End-to-end storefront engineering focused on promotional campaigns, customer social proof, payment options, and theme selection.
-- **Key Contributions:**
-  - Selected and configured the store theme to match the brand aesthetic and product catalog.
-  - Engineered promotional discount setups and campaigns to drive conversions.
-  - Integrated and updated customer reviews functionality on the storefront.
-  - Configured payment options to support smooth customer checkout.
+- Product catalog with real-time search, filtering, grid/list toggle and dark/light mode
+- JWT and bcrypt authentication with two roles (admin, user)
+- Admin dashboard with full CRUD and image upload
+- Checkout built on **MySQL transactions**, so stock stays consistent and overselling is prevented
 
-📫 **Open to:** Full-stack, backend, frontend, and mobile engineering roles (remote, hybrid, or relocation).
+### 🧾 [Mini ERP: REST API](https://github.com/ritamagdy22/ERP) *(in progress)*
+`Node.js` `Express` `MySQL (mysql2)` `JWT` `bcrypt`
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rita-magdy-033054268/) 
+- REST API covering employees, customers, products, orders and payments
+- Normalized MySQL schema with primary/foreign keys, unique constraints and `ON DELETE` / `ON UPDATE` rules for referential integrity
+- Paginated, filterable endpoints using parameterized queries
+- Authentication with bcrypt and JWT, role-based access (admin / manager / staff)
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=RitaMagdy&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=RitaMagdy&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=RitaMagdy&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### 🅿️ Smart Parking App: Graduation Project *(grade: Excellent)*
+`Flutter` `Dart` `MVVM` `REST APIs`
 
----
-[![](https://komarev.com/ghpvc/?username=RitaMagdy&icon=0&color=0)](https://visitcount.itsvg.in)
+- Cross-platform app for remote, multi-location parking slot reservation
+- AI-driven price prediction based on demand, day of week and special occasions
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<details>
+<summary><b>🌐 Client projects at Weagles Marketing (click to expand)</b></summary>
+<br/>
+
+| Project | What I did | Link |
+|---|---|---|
+| **Cleo** (Shopify store) | Customized Liquid templates, integrated an AI shopping assistant, improved checkout, promotions and reviews | [Live](#) |
+| **Interwoven** (e-commerce) | Customized the theme and configured marketing apps for campaigns, including first-visit and birthday discounts | [Live](#) |
+| **Hack Sack** (landing page) | Responsive landing page with a custom domain, product videos and Calendly booking | [Live](#) |
+| **Rocking Code** (educational site) | Calendly and Google Calendar integration with a custom meeting-reminder flow for one-to-one student sessions | [Live](#) |
+
+</details>
+
+## 🧰 Tech stack
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+
+**Backend and database**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+**Mobile**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+**Tools and deployment**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+## 💼 Experience
+
+**Coding Instructor, iSchool** · Mar 2025 – Present (remote)
+Teaching about 700 students aged 10 to 18 across JavaScript, Python, Flutter/Dart, SQL and introductory AI/ML, in project-based live sessions. I also review student code and coach debugging, version control and project design one-to-one.
+
+**Front-End Developer, Weagles Marketing** · Dec 2025 – Oct 2026 (remote)
+Delivered 6 live client products on Shopify and WordPress, improved SEO and performance, and integrated third-party booking and payment services.
+
+## 🎓 Education and training
+
+- B.Sc. Computer Science, Alexandria University (2019 – 2024)
+- Flutter Diploma, Route Academy (2023) · Flutter Bootcamp (2024)
+- Egyptian Collegiate Programming Contest, ECPC (2024)
+- Data Structures and Algorithms, Udemy (2025)
+
+## 🌍 Languages
+
+Arabic (native) · English (fluent) · French (DELF B2)
+
+## 🌱 Currently
+
+- Building the Mini ERP API and a React client for it
+- Learning CI/CD (automated testing and releases)
+- Looking for **junior full-stack roles**, and open to freelance projects
+
+## 🤝 Let's connect
+
+📫 [ritamagdy99@gmail.com](mailto:ritamagdy99@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/rita-magdy-033054268/)
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ritamagdy22&label=Profile%20views&color=111111&style=flat-square" alt="Profile views"/>
+</p>
